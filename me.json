@@ -1,0 +1,15 @@
+{
+  "affiliations": {
+    "ipl": "Univ. Lille, CNRS, Inserm, CHU Lille, Institut Pasteur Lille, U1019 - UMR 9017 - CIIL - Center for Infection and Immunity of Lille, F-59000 Lille, France",
+    "kermit": "KERMIT Research Unit, Department of Data Analysis and Mathematical Modelling, Ghent University, Ghent, Belgium"
+  },
+  "authors": [
+    {
+      "name": "Carlos Vigil-Vásquez",
+      "affiliations": ["ipl", "kermit"],
+      "corresponding": true,
+      "email": "carlos.vigil.v@gmail.com",
+      "orcid": "0000-0001-8523-6159"
+    }
+  ]
+}

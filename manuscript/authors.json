@@ -1,0 +1,35 @@
+{
+  "affiliations": {
+    "mit-csb": "Department of Computational and Systems Biology, Massachusetts Institute of Technology, Cambridge, Massachusetts, United States of America",
+    "broad": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, United States of America",
+    "stanford-bioe": "Department of Bioengineering, Stanford University, Stanford, California, United States of America",
+    "eth-bsse": "Department of Biosystems Science and Engineering, ETH Zurich, Basel, Switzerland",
+    "unused-demo": "This unused affiliation is automatically omitted from the formatted header"
+  },
+  "authors": [
+    {
+      "name": "Elena M. Vasquez",
+      "affiliations": ["mit-csb", "broad"],
+      "equal_contribution": true,
+      "corresponding": true,
+      "email": "evasquez@mit.edu",
+      "orcid": "0000-0002-1825-0097"
+    },
+    {
+      "name": "Kenji Takahashi",
+      "affiliations": ["mit-csb"],
+      "equal_contribution": true
+    },
+    {
+      "name": "Priya Nair",
+      "affiliations": ["stanford-bioe"],
+      "note": "Current address: Department of Genome Sciences, University of Washington, Seattle, Washington, United States of America"
+    },
+    {
+      "name": "Lukas Lindner",
+      "affiliations": ["eth-bsse", "broad"],
+      "corresponding": true,
+      "email": "llindner@ethz.ch"
+    }
+  ]
+}

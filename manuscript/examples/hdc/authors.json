@@ -1,0 +1,33 @@
+{
+  "affiliations": {
+    "ucb-redwood": "Redwood Center for Theoretical Neuroscience, University of California, Berkeley, Berkeley, California, United States of America",
+    "eth-iis": "Integrated Systems Laboratory, ETH Zurich, Zurich, Switzerland",
+    "cmu-ml": "Machine Learning Department, Carnegie Mellon University, Pittsburgh, Pennsylvania, United States of America"
+  },
+  "authors": [
+    {
+      "name": "Mateo R. Delgado",
+      "affiliations": ["ucb-redwood"],
+      "equal_contribution": true,
+      "corresponding": true,
+      "email": "mdelgado@berkeley.edu",
+      "orcid": "0000-0003-1415-9265"
+    },
+    {
+      "name": "Hanna Lindqvist",
+      "affiliations": ["eth-iis"],
+      "equal_contribution": true
+    },
+    {
+      "name": "Satoshi Morita",
+      "affiliations": ["cmu-ml", "ucb-redwood"],
+      "note": "Current address: Neuromorphic Computing Lab, Intel Labs, Santa Clara, California, United States of America"
+    },
+    {
+      "name": "Claire Okafor",
+      "affiliations": ["eth-iis"],
+      "corresponding": true,
+      "email": "cokafor@iis.ee.ethz.ch"
+    }
+  ]
+}
